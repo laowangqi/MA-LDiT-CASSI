@@ -1,0 +1,21 @@
+# 数据集和图片
+CAVE_512_28/
+*.mat
+*.png
+*.jpg
+
+# 权重文件
+checkpoints/
+checkpoints_ma_ldit/
+*.pth
+*.pt
+
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE 和系统文件
+.vscode/
+.idea/
+.DS_Store
